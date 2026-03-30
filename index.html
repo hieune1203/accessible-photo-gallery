@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Thư viện ảnh tiếp cận (Accessible Gallery)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="addTabFocus()"> <div id="image">
+        Di chuột hoặc dùng phím Tab để xem ảnh.
+    </div>
+
+    <div class="preview-container">
+        <img class="preview" alt="Rừng thông buổi sáng" src="https://picsum.photos/id/10/200/150" 
+             onmouseover="upDate(this)" onmouseleave="unDo()" 
+             onfocus="upDate(this)" onblur="unDo()">
+
+        <img class="preview" alt="Vách đá ven biển" src="https://picsum.photos/id/11/200/150" 
+             onmouseover="upDate(this)" onmouseleave="unDo()" 
+             onfocus="upDate(this)" onblur="unDo()">
+
+        <img class="preview" alt="Hồ nước trên núi" src="https://picsum.photos/id/12/200/150" 
+             onmouseover="upDate(this)" onmouseleave="unDo()" 
+             onfocus="upDate(this)" onblur="unDo()">
+
+        <img class="preview" alt="Đường mòn trong rừng" src="https://picsum.photos/id/13/200/150" 
+             onmouseover="upDate(this)" onmouseleave="unDo()" 
+             onfocus="upDate(this)" onblur="unDo()">
+
+        <img class="preview" alt="Bầu trời đêm" src="https://picsum.photos/id/14/200/150" 
+             onmouseover="upDate(this)" onmouseleave="unDo()" 
+             onfocus="upDate(this)" onblur="unDo()">
+
+        <img class="preview" alt="Thác nước chảy" src="https://picsum.photos/id/15/200/150" 
+             onmouseover="upDate(this)" onmouseleave="unDo()" 
+             onfocus="upDate(this)" onblur="unDo()">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
